@@ -26,7 +26,7 @@ func withTools(stages []imagefile.Stage) []imagefile.Stage {
 
 // snapshot is the day of the Debian archive the tools come from. The tools
 // change when miso moves it, not when Debian does.
-const snapshot = "20260928T000000Z"
+const snapshot = "20261214T000000Z"
 
 // toolPackages are what makes a disk: repart and ukify, the loader and the
 // stub they need, and what formats the file systems. A kernel is unpacked by
