@@ -2,7 +2,7 @@ module github.com/The127/miso
 
 go 1.27.2
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/dustin/go-humanize v1.1.0
@@ -26,6 +26,6 @@ require (
 	github.com/pierrec/lz4/v4 v4.1.22 // indirect
 	github.com/u-root/uio v0.0.0-20240224005618-d2acac8f3701 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
-	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sync v0.24.0 // indirect
 )
