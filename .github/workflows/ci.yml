@@ -28,7 +28,7 @@ jobs:
         with:
           tool: mdbook
       # install only, `just lint` runs it so that ci and the hooks agree
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.14.0
           install-only: true
